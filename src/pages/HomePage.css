@@ -1,0 +1,49 @@
+.home-page {
+  min-height: calc(100vh - var(--top-nav-height));
+  background: rgba(255, 255, 255, 0.9);
+}
+.home-name-container {
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+}
+.home-name-container p {
+  margin: 0;
+}
+.starter-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.name-home-1 {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 300;
+  font-size: 30px;
+  color: black;
+}
+.name-home-2 {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  color: black;
+}
+.create-btn-container {
+  background: black;
+  padding: 5px 20px;
+  border-radius: 100px;
+  margin: 10px;
+}
+
+.create-btn-container a {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  color: white;
+}
+.post-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+

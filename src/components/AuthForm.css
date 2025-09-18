@@ -1,0 +1,116 @@
+.auth-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.auth-form-container {
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: #242424;
+  z-index: 1;
+}
+
+.auth-form-container::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  top: -20px;
+  left: -20px;
+  right: -20px;
+  bottom: -20px;
+
+  background: radial-gradient(
+    ellipse,
+    rgba(67, 255, 133, 0.4),
+    rgba(0, 110, 255, 0.4),
+    transparent 70%
+  );
+  transition: transform 0.3s ease-in-out;
+  filter: blur(40px);
+}
+.auth-form-container:hover::before {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
+.auth-form-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 20px 25px 20px;
+  border-radius: 10px;
+  border: 0.5px solid rgba(45, 45, 45, 1);
+  background: rgba(41, 41, 41, 1);
+}
+
+.input-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 340px;
+}
+.auth-form-hyper {
+  color: #646cff;
+  text-decoration: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 0.7em;
+  margin-top: 10px;
+  padding: 0;
+}
+
+.auth-form-hyper:hover {
+  color: #535bf2;
+}
+
+.input-form input {
+  min-width: 200px;
+  width: 250px;
+  padding: 10px;
+  font-size: 13.5px;
+  vertical-align: middle;
+  border: 1px solid white;
+  border-radius: 10px;
+}
+.input-form h6 {
+  margin: 5px;
+  font-size: 11px;
+}
+.auth-submit-form {
+  width: 100%;
+  margin: 10px 0px 10px 0px;
+  padding: 5px;
+  font-size: 12px;
+  background: #00b075;
+}
+
+.password-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.password-input-container span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.password-input-container input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+/* This styles the icon itself */
+.password-toggle-icon {
+  position: absolute;
+  right: 15px; /* Position it 15px from the right edge */
+  cursor: pointer;
+  color: #888; /* Give it a subtle color */
+}
+
+.password-toggle-icon:hover {
+  color: #fff; /* Make it brighter on hover */
+}

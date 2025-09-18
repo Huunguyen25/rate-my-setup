@@ -1,0 +1,64 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  gap: 8px;
+}
+.pagination span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: black;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.pagination button:disabled {
+  color: #222;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  color: #444;
+}
+.posts-indices {
+  font-family: "Noto Sans", sans-serif;
+  background-color: transparent;
+  color: black;
+  font-weight: 100;
+  font-size: 10px;
+}
+.pagination button.active {
+  color: black;
+  background-color: transparent;
+  font-weight: 700;
+}
+
+.pagination .ellipsis {
+  cursor: default;
+  background-color: transparent;
+  border: none;
+}
+
+.current-page-indic {
+  color: black;
+}
+.page-selector {
+}
+.page-selector-btn {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 10px;
+  background-color: transparent;
+  color: black;
+  display: flex;
+  align-items: center;
+  padding: 0px;
+  outline: none;
+}
+.page-selector-container {
+  display: flex;
+  gap: 10px;
+}

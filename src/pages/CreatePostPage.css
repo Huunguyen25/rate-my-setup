@@ -1,0 +1,78 @@
+.create-post-page {
+  background-color: white;
+  min-height: 100vh;
+}
+.create-post-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.create-post-form-container {
+}
+.create-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.create-page-title-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.create-page-label {
+  width: fit-content;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 600;
+  margin: 5px;
+  color: black;
+}
+.create-page-title-container input {
+  height: 25px;
+  padding: 5px 10px;
+  font-size: 16px;
+  transition: border 0.3s ease;
+  color: black;
+}
+
+.create-page-title-container input:focus {
+  border: 2px solid #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  outline: none;
+}
+
+.create-page-content-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.btn-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+  gap: 5px;
+}
+.create-form-submit {
+}
+.create-form-cancel {
+  background: transparent;
+  border: 1px solid black;
+  color: black;
+}
+.post-btn {
+  display: flex;
+  justify-content: center;
+  font-family: "Josefin Sans", sans-serif;
+  border-radius: 100px;
+  font-size: 12px;
+  cursor: pointer;
+  width: 100px;
+  padding: 5px;
+}
+.title-input-el {
+  border: 1px solid gray;
+  border-radius: 3px;
+  background-color: transparent;
+}

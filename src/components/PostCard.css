@@ -1,0 +1,84 @@
+.post-card {
+  display: block;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden; /* Ensures content respects the border radius */
+  text-decoration: none;
+  color: black;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.media-carousel-container {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+  overflow: hidden;
+  position: relative;
+}
+.media-carousel-container .swiper,
+.media-carousel-container .swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.media-carousel-container .swiper-slide img,
+.media-carousel-container .swiper-slide video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.post-card-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #1a1a1a;
+}
+
+.media-swiper,
+.swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ffffff !important;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  width: 40px !important;
+  height: 40px !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 16px !important;
+  font-weight: bold;
+}
+
+.post-card-info {
+  padding: 15px;
+}
+
+.post-card-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.25rem;
+}
+.post-card-info h3 {
+  color: black;
+}
+
+.post-card-footer {
+  font-size: 0.8rem;
+  color: #888;
+}

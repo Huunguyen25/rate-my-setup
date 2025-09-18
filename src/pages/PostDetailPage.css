@@ -1,0 +1,89 @@
+.media-carousel-container {
+  width: 800px;
+  height: 450px;
+  aspect-ratio: 16 / 9; /* Enforces the 16:9 ratio */
+  background-color: #000; /* The color of the "black bars" */
+  border-radius: 8px; /* Optional: for rounded corners */
+  overflow: hidden; /* Ensures the media stays within the container */
+  position: relative; /* Good practice for containers */
+  margin: 15px;
+}
+
+/* Ensure the Swiper component fills our container */
+.media-carousel-container .swiper,
+.media-carousel-container .swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+.media-carousel-container .swiper-slide img,
+.media-carousel-container .swiper-slide video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* This is the key for fitting the media inside the container */
+.media-carousel-container img,
+.media-carousel-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Scales the media to fit, creating black bars */
+}
+
+/* Optional: Keep your Swiper navigation styles */
+.media-carousel-container .swiper-button-next,
+.media-carousel-container .swiper-button-prev {
+  color: #ffffff !important;
+}
+
+.post-detail-page {
+  min-height: calc(100vh - var(--top-nav-height));
+  padding-top: var(--top-nav-height);
+}
+.post-detail-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.post-title-text {
+}
+.rounded-post-container {
+  background: white;
+  min-width: 830px;
+  border-radius: 15px;
+}
+.op-info {
+  display: flex;
+  flex-direction: column;
+  margin: 15px;
+  gap: 5px;
+}
+.op-info-text {
+  font-family: "Noto Sans", sans-serif;
+  color: black;
+  margin: 0px;
+}
+.author-info {
+  font-weight: 600;
+  font-size: 12px;
+}
+.op-post-date {
+  font-weight: 400;
+  font-size: 10px;
+}
+
+.post-content {
+  margin: 15px;
+}
+
+.post-content p {
+  color: black;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 13px;
+}
+.post-interactions {
+  background: gray;
+  height: 30px;
+  border-radius: 100px;
+  margin: 0 15px;
+}

@@ -1,0 +1,16 @@
+#root {
+  --top-nav-height: 50px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+.body {
+}
+
+.home-page {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--top-nav-height);
+}
+
